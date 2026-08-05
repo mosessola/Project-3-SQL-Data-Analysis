@@ -1,0 +1,69 @@
+======================================================================
+QUERY FILE: 01_explore_schema.sql
+======================================================================
+
+--- [1] Peek at the first 10 rows to understand the table shape ---
+OrderID   | OrderDate  | CustomerID | Product | Quantity | UnitPrice | ShippingAddress | PaymentMethod | OrderStatus | TrackingNumber | ItemsInCart | CouponCode | ReferralSource | TotalPrice
+----------+------------+------------+---------+----------+-----------+-----------------+---------------+-------------+----------------+-------------+------------+----------------+-----------
+ORD200000 | 2023-01-04 | C72649     | Monitor | 5        | 570.62    | 928 Main St     | Debit Card    | Shipped     | TRK37947903    | 7           | SAVE10     | Instagram      | 2853.1    
+ORD200001 | 2024-08-23 | C75739     | Phone   | 2        | 151.35    | 823 Main St     | Online        | Shipped     | TRK91186779    | 3           | SAVE10     | Referral       | 302.7     
+ORD200002 | 2024-02-27 | C81728     | Tablet  | 5        | 550.68    | 512 Main St     | Credit Card   | Cancelled   | TRK42903982    | 8           | FREESHIP   | Email          | 2753.4    
+ORD200003 | 2023-10-15 | C33540     | Chair   | 1        | 273.19    | 275 Main St     | Debit Card    | Returned    | TRK62788070    | 5           | SAVE10     | Facebook       | 273.19    
+ORD200004 | 2025-05-08 | C81840     | Printer | 4        | 626.01    | 668 Main St     | Online        | Delivered   | TRK29241424    | 8           | SAVE10     | Email          | 2504.04   
+ORD200005 | 2023-10-23 | C37249     | Phone   | 2        | 245.86    | 934 Main St     | Credit Card   | Shipped     | TRK72976927    | 4           | SAVE10     | Instagram      | 491.72    
+ORD200006 | 2025-06-17 | C83492     | Laptop  | 1        | 664.42    | 986 Main St     | Gift Card     | Returned    | TRK96417362    | 6           | SAVE10     | Facebook       | 664.42    
+ORD200007 | 2023-05-12 | C41460     | Monitor | 5        | 149.55    | 706 Main St     | Cash          | Shipped     | TRK78809193    | 9           | FREESHIP   | Facebook       | 747.75    
+ORD200008 | 2025-04-02 | C26817     | Phone   | 2        | 134.28    | 904 Main St     | Gift Card     | Cancelled   | TRK61042692    | 2           | No Coupon  | Email          | 268.56    
+ORD200009 | 2023-11-21 | C31946     | Desk    | 4        | 509.38    | 102 Main St     | Credit Card   | Shipped     | TRK33478363    | 6           | SAVE10     | Google         | 2037.52   
+
+--- [2] How many total order records are we working with? ---
+total_orders
+------------
+1200        
+
+--- [3] What distinct values exist for key categorical columns? ---
+Product
+-------
+Chair  
+Desk   
+Laptop 
+Monitor
+Phone  
+Printer
+Tablet 
+
+--- [4] Statement 4 ---
+PaymentMethod
+-------------
+Cash         
+Credit Card  
+Debit Card   
+Gift Card    
+Online       
+
+--- [5] Statement 5 ---
+OrderStatus
+-----------
+Cancelled  
+Delivered  
+Pending    
+Returned   
+Shipped    
+
+--- [6] Statement 6 ---
+ReferralSource
+--------------
+Email         
+Facebook      
+Google        
+Instagram     
+Referral      
+
+--- [7] Statement 7 ---
+CouponCode
+----------
+FREESHIP  
+No Coupon 
+SAVE10    
+WINTER15  
+

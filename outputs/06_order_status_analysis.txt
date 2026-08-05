@@ -1,0 +1,42 @@
+======================================================================
+QUERY FILE: 06_order_status_analysis.sql
+======================================================================
+
+--- [1] Breakdown by status ---
+OrderStatus | orders | revenue   | pct_of_orders
+------------+--------+-----------+--------------
+Cancelled   | 250    | 276396.21 | 20.83        
+Returned    | 247    | 243277.7  | 20.58        
+Pending     | 237    | 256328.15 | 19.75        
+Shipped     | 235    | 246159.58 | 19.58        
+Delivered   | 231    | 242600.32 | 19.25        
+
+--- [2] (Cancelled or Returned) and look at them individually ---
+OrderID   | CustomerID | Product | OrderStatus | TotalPrice
+----------+------------+---------+-------------+-----------
+ORD201122 | C38840     | Monitor | Returned    | 3390.95   
+ORD200469 | C13877     | Chair   | Cancelled   | 3384.9    
+ORD200328 | C18404     | Tablet  | Cancelled   | 3370.2    
+ORD200326 | C65986     | Laptop  | Returned    | 3352.4    
+ORD200527 | C27202     | Chair   | Cancelled   | 3267.35   
+ORD200768 | C35987     | Tablet  | Cancelled   | 3267.3    
+ORD200889 | C36725     | Monitor | Cancelled   | 3253.6    
+ORD200802 | C84331     | Chair   | Cancelled   | 3223.2    
+ORD200957 | C73575     | Monitor | Returned    | 3219.45   
+ORD200086 | C88205     | Printer | Cancelled   | 3215.15   
+ORD200967 | C52879     | Tablet  | Returned    | 3194.6    
+ORD200296 | C48453     | Desk    | Cancelled   | 3194.0    
+ORD200364 | C85282     | Phone   | Cancelled   | 3143.7    
+ORD200764 | C35983     | Laptop  | Cancelled   | 3137.15   
+ORD200010 | C43443     | Tablet  | Returned    | 3129.85   
+ORD200820 | C35377     | Phone   | Returned    | 3119.05   
+ORD200450 | C36408     | Monitor | Returned    | 3075.5    
+ORD200633 | C79533     | Laptop  | Cancelled   | 3008.6    
+ORD200731 | C71310     | Printer | Returned    | 2922.3    
+ORD200916 | C35669     | Printer | Returned    | 2894.15   
+
+--- [3] Total revenue tied up in failed orders vs. the rest of the business ---
+failed_revenue | healthy_revenue | pct_revenue_at_risk
+---------------+-----------------+--------------------
+519673.91      | 745088.05       | 41.09              
+

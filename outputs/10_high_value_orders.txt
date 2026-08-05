@@ -1,0 +1,70 @@
+======================================================================
+QUERY FILE: 10_high_value_orders.sql
+======================================================================
+
+--- [1] Top 10 highest-value orders overall ---
+OrderID   | CustomerID | Product | Quantity | TotalPrice | OrderStatus
+----------+------------+---------+----------+------------+------------
+ORD200789 | C57276     | Tablet  | 5        | 3456.4     | Delivered  
+ORD201122 | C38840     | Monitor | 5        | 3390.95    | Returned   
+ORD200632 | C67260     | Laptop  | 5        | 3390.8     | Delivered  
+ORD200469 | C13877     | Chair   | 5        | 3384.9     | Cancelled  
+ORD200328 | C18404     | Tablet  | 5        | 3370.2     | Cancelled  
+ORD200107 | C16775     | Printer | 5        | 3353.75    | Shipped    
+ORD200326 | C65986     | Laptop  | 5        | 3352.4     | Returned   
+ORD201065 | C47778     | Printer | 5        | 3334.0     | Delivered  
+ORD201031 | C59183     | Phone   | 5        | 3322.55    | Pending    
+ORD200463 | C25276     | Laptop  | 5        | 3313.9     | Shipped    
+
+--- [2] Project 2 EDA boxplot analysis), filtered with WHERE ---
+OrderID   | CustomerID | Product | Quantity | TotalPrice
+----------+------------+---------+----------+-----------
+ORD200789 | C57276     | Tablet  | 5        | 3456.4    
+ORD201122 | C38840     | Monitor | 5        | 3390.95   
+ORD200632 | C67260     | Laptop  | 5        | 3390.8    
+ORD200469 | C13877     | Chair   | 5        | 3384.9    
+ORD200328 | C18404     | Tablet  | 5        | 3370.2    
+ORD200107 | C16775     | Printer | 5        | 3353.75   
+ORD200326 | C65986     | Laptop  | 5        | 3352.4    
+ORD201065 | C47778     | Printer | 5        | 3334.0    
+ORD201031 | C59183     | Phone   | 5        | 3322.55   
+ORD200463 | C25276     | Laptop  | 5        | 3313.9    
+ORD200361 | C53464     | Printer | 5        | 3299.25   
+ORD200367 | C13108     | Laptop  | 5        | 3293.85   
+ORD200837 | C88029     | Chair   | 5        | 3277.75   
+ORD200527 | C27202     | Chair   | 5        | 3267.35   
+ORD200768 | C35987     | Tablet  | 5        | 3267.3    
+ORD200889 | C36725     | Monitor | 5        | 3253.6    
+ORD200540 | C87281     | Laptop  | 5        | 3243.25   
+ORD200802 | C84331     | Chair   | 5        | 3223.2    
+ORD200957 | C73575     | Monitor | 5        | 3219.45   
+ORD200086 | C88205     | Printer | 5        | 3215.15   
+ORD200221 | C93473     | Tablet  | 5        | 3196.85   
+ORD200967 | C52879     | Tablet  | 5        | 3194.6    
+ORD200296 | C48453     | Desk    | 5        | 3194.0    
+ORD201079 | C89979     | Phone   | 5        | 3170.0    
+ORD200364 | C85282     | Phone   | 5        | 3143.7    
+ORD200764 | C35983     | Laptop  | 5        | 3137.15   
+ORD200010 | C43443     | Tablet  | 5        | 3129.85   
+ORD200820 | C35377     | Phone   | 5        | 3119.05   
+ORD200097 | C15624     | Tablet  | 5        | 3097.6    
+ORD200241 | C20817     | Chair   | 5        | 3078.35   
+ORD200450 | C36408     | Monitor | 5        | 3075.5    
+ORD200876 | C90363     | Chair   | 5        | 3044.55   
+ORD200492 | C39074     | Laptop  | 5        | 3032.6    
+ORD200633 | C79533     | Laptop  | 5        | 3008.6    
+
+--- [3] on the ShippingAddress column (e.g. everyone on "Main St") ---
+OrderID   | CustomerID | ShippingAddress | TotalPrice
+----------+------------+-----------------+-----------
+ORD200789 | C57276     | 183 Main St     | 3456.4    
+ORD201122 | C38840     | 766 Main St     | 3390.95   
+ORD200632 | C67260     | 463 Main St     | 3390.8    
+ORD200469 | C13877     | 893 Main St     | 3384.9    
+ORD200328 | C18404     | 546 Main St     | 3370.2    
+ORD200107 | C16775     | 848 Main St     | 3353.75   
+ORD200326 | C65986     | 273 Main St     | 3352.4    
+ORD201065 | C47778     | 488 Main St     | 3334.0    
+ORD201031 | C59183     | 136 Main St     | 3322.55   
+ORD200463 | C25276     | 214 Main St     | 3313.9    
+
